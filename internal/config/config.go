@@ -396,7 +396,7 @@ func defaultConfig() *Config {
 	return &Config{
 		Server: ServerConfig{
 			Listen:       ":8080",
-			Title:        "Muximux",
+			Title:        "商网应用门户网站",
 			Language:     "en",
 			LogLevel:     "info",
 			LogFormat:    "text",

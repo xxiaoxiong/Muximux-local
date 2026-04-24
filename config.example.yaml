@@ -10,7 +10,7 @@
 # ─── Server ─────────────────────────────────────
 server:
   listen: ":8080"              # Listen address (host:port)
-  title: "Muximux"             # Page title shown in browser tab
+  title: "商网应用门户网站"          # Page title shown in browser tab
   log_level: info              # debug, info, warn, error (hot-reloadable)
   proxy_timeout: 30s           # Global timeout for proxied requests
   # base_path: /muximux        # Subpath when behind a reverse proxy (e.g. /muximux)

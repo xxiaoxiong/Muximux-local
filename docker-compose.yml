@@ -9,7 +9,10 @@
 
 services:
   muximux:
-    image: ghcr.io/mescon/muximux:latest
+    image: muximux-local:latest
+    build:
+      context: .
+      dockerfile: Dockerfile
     container_name: muximux
     init: true
     restart: unless-stopped
@@ -17,8 +20,12 @@ services:
       - no-new-privileges:true
     cap_drop:
       - ALL
+    cap_add:
+      - CHOWN
+      - SETGID
+      - SETUID
     ports:
-      - "8080:8080"
+      - "8888:8080"
       # Uncomment if using tls.domain or gateway with domain-based sites:
       # - "80:80"    # HTTP→HTTPS redirect + ACME challenges
       # - "443:443"  # HTTPS

@@ -49,7 +49,7 @@ WORKDIR /app
 # Copy binary and entrypoint
 COPY --from=backend /muximux ./muximux
 COPY docker-entrypoint.sh /docker-entrypoint.sh
-RUN chmod +x /docker-entrypoint.sh
+RUN sed -i 's/\r$//' /docker-entrypoint.sh && chmod +x /docker-entrypoint.sh
 
 # PUID/PGID for bind-mount permission matching (linuxserver.io convention)
 ENV PUID=1000 PGID=1000

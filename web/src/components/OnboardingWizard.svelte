@@ -405,7 +405,7 @@
   })));
 
   const previewConfig = $derived<Config>({
-    title: 'Muximux',
+    title: '商网应用门户网站',
     navigation: {
       position: $selectedNavigation, width: '220px',
       auto_hide: navAutoHide, auto_hide_delay: navAutoHideDelay,
